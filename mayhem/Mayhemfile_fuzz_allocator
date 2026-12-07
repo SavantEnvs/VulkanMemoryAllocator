@@ -1,0 +1,9 @@
+project: savantenvs/VulkanMemoryAllocator
+target: fuzz_allocator
+cmds:
+  - cmd: /mayhem/fuzz_allocator
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_allocator/testsuite
